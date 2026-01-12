@@ -1,0 +1,33 @@
+Inserted 100000001 100 Ransomware
+Inserted 100000002 95 Ransomware
+Inserted 100000003 85 Ransomware
+Inserted 200000001 30 Spyware
+Inserted 200000002 70 Spyware
+Inserted 300000001 15 Phishing
+Inserted 300000002 45 Phishing
+Inserted 300000003 75 Phishing
+300000003 75 Phishing
+300000002 45 Phishing
+300000001 15 Phishing
+100000001 100 Ransomware
+100000002 95 Ransomware
+100000003 85 Ransomware
+200000002 70 Spyware
+200000001 30 Spyware
+Average Ransomware severity 93.33
+Average Spyware severity 50.00
+Average Phishing severity 45.00
+8 total packets.
+100000001 100 Ransomware
+100000002 95 Ransomware
+100000003 85 Ransomware
+200000002 70 Spyware
+Removed 100000002
+300000003 75 Phishing
+300000002 45 Phishing
+300000001 15 Phishing
+100000001 100 Ransomware
+100000003 85 Ransomware
+200000002 70 Spyware
+200000001 30 Spyware
+7 total packets.

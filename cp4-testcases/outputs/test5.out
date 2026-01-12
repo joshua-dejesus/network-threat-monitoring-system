@@ -1,0 +1,44 @@
+Inserted 123456789 35 Botnet
+Inserted 234567890 65 Botnet
+Inserted 345678901 95 Botnet
+Inserted 456789012 25 Worm
+Inserted 567890123 85 Worm
+Inserted 678901234 45 Exploit
+Inserted 789012345 75 Exploit
+Inserted 890123456 55 Exploit
+Inserted 901234567 15 Rootkit
+Inserted 012345678 100 Rootkit
+345678901 95 Botnet
+234567890 65 Botnet
+123456789 35 Botnet
+789012345 75 Exploit
+890123456 55 Exploit
+678901234 45 Exploit
+012345678 100 Rootkit
+901234567 15 Rootkit
+567890123 85 Worm
+456789012 25 Worm
+10 total packets.
+Average Botnet severity 65.00
+Average Worm severity 55.00
+Average Exploit severity 58.33
+Average Rootkit severity 57.50
+345678901 95 Botnet
+234567890 65 Botnet
+123456789 35 Botnet
+789012345 75 Exploit
+890123456 55 Exploit
+678901234 45 Exploit
+567890123 85 Worm
+Packet 999999999 not found.
+Removed 345678901
+Removed 012345678
+234567890 65 Botnet
+123456789 35 Botnet
+789012345 75 Exploit
+890123456 55 Exploit
+678901234 45 Exploit
+901234567 15 Rootkit
+567890123 85 Worm
+456789012 25 Worm
+8 total packets.
